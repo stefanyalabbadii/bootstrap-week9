@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palestinian 5 Course Meal</title>
+    <!-- Bootstrap CSS -->
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        .bg-pink {
+            background-color: #ff69b4 !important; /* Light pink; use any pink shade you prefer */
+        }
+    </style>
+</head>
+<body>
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-12">
+            <h1 class="display-1 text-center">Palestinian 5 Course Meal</h1>
+        </div>
+    </div>
+    
+    <!-- First Row for Courses 1 and 2 -->
+    <div class="row text-center mt-4">
+        <div class="col-md-6 col-lg-6">
+            <img src="palestinian-hummus.png" class="img-fluid" alt="Hummus">
+            <h3>Appetizer: Hummus</h3>
+            <p>Summarized recipe: A smooth blend of chickpeas, tahini, lemon juice, and garlic, served with olive oil and pita bread.</p>
+        </div>
+        <div class="col-md-6 col-lg-6">
+            <img src="palestinian-tabouleh.png" class="img-fluid" alt="Tabouleh">
+            <h3>Salad: Tabouleh</h3>
+            <p>Summarized recipe: A fresh herb salad with parsley, mint, bulgur, tomatoes, lemon juice, and olive oil.</p>
+        </div>
+    </div>
+    
+    <!-- Second Row for Courses 3, 4, and 5 -->
+    <div class="row text-center mt-4">
+        <div class="col-md-6 col-lg-4">
+            <img src="palestinian-makloubeh.png" class="img-fluid" alt="Makloubeh">
+            <h3>Main Course: Makloubeh</h3>
+            <p>Summarized recipe: An upside-down rice dish with fried vegetables and meat, seasoned with aromatic spices.</p>
+        </div>
+        <div class="col-md-6 col-lg-4">
+            <img src="palestinian-cheese-platter.png" class="img-fluid" alt="Cheese Course">
+            <h3>Cheese Course: Palestinian Cheese Platter</h3>
+            <p>Summarized recipe: An assortment of Palestinian cheeses, such as Nabulsi and Ackawi, served with olives and figs.</p>
+        </div>
+        <div class="col-md-12 col-lg-4">
+            <img src="palestinian-knafeh.png" class="img-fluid" alt="Knafeh">
+            <h3>Dessert: Knafeh</h3>
+            <p>Summarized recipe: A sweet cheese pastry soaked in sugar-based syrup, topped with pistachios.</p>
+        </div>
+    </div>
+</div>
+
+<div class="explanation-section mt-5 bg-pink">
+    <h2>Explanation of Bootstrap Usage</h2>
+</div>
+<div class="row text-center mt-4">
+    <p class="explanation">
+        <div class="col-6 mt-5">
+            <h2>First Step</h2>
+            <p>I looked up the links for JS and CSS in the bootstrap website, copied and pasted them here.</p>
+            <p> I wrapped the webpage content within a container class.
+                 This choice was made to provide a responsive, fixed-width center-aligned layout for the content on medium
+                  to large screens, while automatically adjusting to a fluid layout on smaller screens</p>
+                  <p>To organize the meal courses visually, I utilized Bootstrap's grid system, dividing the
+                     content into rows (row) and columns. For the courses, I used col-md-6 for medium devices to
+                      display two courses per row, enhancing readability and spatial distribution. As the screen 
+                      size increases, the col-lg-4 and col-lg-6 classes adjust the layout to accommodate more content
+                       side by side, optimizing the use of space and maintaining a balanced design.</p>
+        </div>
+        <div class="col-6 mt-5">
+            <h2>Second Steps</h2>
+            <p>Each course was presented in its column, paired with an image to visually
+                 represent the dish. The img-fluid class was applied to all images to ensure they
+                  are responsive and scale with their containing elements.
+
+            </p>
+            <p>Alongside each image, a brief summary of the recipe was provided</p>
+            <p> The use of different column size classes (col-md-6, col-lg-4, col-lg-6) underpins
+                 the webpage's responsive design</p>
+            <p>As the viewport width increases, the layout transitions to display multiple columns side by side, making
+                 efficient use of the available screen real estate. This responsive behavior is crucial for accommodating 
+                 a wide range of devices, from mobile phones to desktop monitors</p>
+
+        </div>
+    </p>
+</div>
+
+<!-- Bootstrap JS, Popper.js, and jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
